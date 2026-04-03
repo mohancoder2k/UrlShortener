@@ -41,5 +41,5 @@ public class ShortUrl {
         createdAt = LocalDateTime.now();
     }
     
-    private String messgae;
+   
 }
