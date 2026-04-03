@@ -40,6 +40,6 @@ public class ShortUrl {
     protected void onCreate() {
         createdAt = LocalDateTime.now();
     }
-    @Column(nullable = false)
+    
     private String messgae;
 }
