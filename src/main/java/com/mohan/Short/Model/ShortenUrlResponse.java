@@ -20,4 +20,5 @@ public class ShortenUrlResponse {
     private String originalUrl;
     private LocalDateTime createdAt;
     private LocalDateTime expiresAt;
+    private String message;
 }

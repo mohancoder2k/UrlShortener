@@ -36,12 +36,13 @@ public class UrlShortenerApiController {
 
         ShortUrl shortUrl = urlShortenerService.createShortUrl(request.getUrl());
         
-        // Build the short URL string
         String baseUrl = getBaseUrl(httpRequest);
         String shortUrlString = baseUrl + "/api/v1/urls/" + shortUrl.getShortCode();
         
-        // Map to Response DTO
         ShortenUrlResponse response = new ShortenUrlResponse();
+        // THE NEW FIELD:
+        response.setMessage("URL shortened successfully!"); 
+        
         response.setShortCode(shortUrl.getShortCode());
         response.setShortUrl(shortUrlString);
         response.setOriginalUrl(shortUrl.getOriginalUrl());
