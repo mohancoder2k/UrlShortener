@@ -17,6 +17,7 @@ import java.net.URI;
 
 @RestController
 @RequestMapping("/api/v1/urls") // Standard REST versioning
+@CrossOrigin(origins = "*")
 public class UrlShortenerApiController {
 
     private final UrlShortenerService urlShortenerService;
