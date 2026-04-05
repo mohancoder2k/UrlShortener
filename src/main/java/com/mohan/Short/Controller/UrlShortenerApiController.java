@@ -42,7 +42,7 @@ public class UrlShortenerApiController {
         
         ShortenUrlResponse response = new ShortenUrlResponse();
         // THE NEW FIELD:
-        response.setMessage("URL shortened successfully!"); 
+        response.setMessage("URL shortened successfully!, : OK"); 
         
         response.setShortCode(shortUrl.getShortCode());
         response.setShortUrl(shortUrlString);
