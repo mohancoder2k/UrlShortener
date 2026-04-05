@@ -17,7 +17,7 @@ import java.net.URI;
 
 @RestController
 @RequestMapping("/api/v1/urls") // Standard REST versioning
-@CrossOrigin(origins = "*")
+@CrossOrigin(origins = "https://papaya-kangaroo-0cfcac.netlify.app/")
 public class UrlShortenerApiController {
 
     private final UrlShortenerService urlShortenerService;
